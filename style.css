@@ -109,3 +109,37 @@ nav ul li a {
     nav { display: none; }
     .section { padding: 60px 5%; }
 }
+/* Стили для компьютеров (по умолчанию) */
+.container {
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+}
+
+.card {
+    width: 30%; /* Карточки в ряд на ПК */
+}
+
+/* Стили для телефонов */
+@media (max-width: 768px) {
+    .container {
+        width: 100%; /* Контейнер занимает всю ширину */
+        padding: 0 15px; /* Добавляем отступы по бокам, чтобы текст не лип к краям */
+    }
+
+    .card {
+        width: 100%; /* Карточки встают друг под друга */
+        margin-bottom: 20px;
+    }
+
+    h1 {
+        font-size: 24px; /* Уменьшаем размер шрифта, чтобы он не вылезал */
+    }
+
+    /* Если у тебя есть фоновое изображение, которое обрезается */
+    .hero-section {
+        background-size: cover;
+        background-position: center;
+        height: 400px; /* Задаем фиксированную высоту для мобильных */
+    }
+}
