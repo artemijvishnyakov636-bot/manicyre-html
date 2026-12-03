@@ -3,32 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nail Art Studio | Имя Подруги</title>
+    <title>Nail Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-
     <header>
-        <div class="container header-container">
+        <div class="container header-flex">
             <div class="logo">NAIL STUDIO</div>
             <nav>
-                <ul class="nav-links">
+                <ul>
                     <li><a href="#home">Главная</a></li>
                     <li><a href="#services">Услуги</a></li>
                     <li><a href="#gallery">Работы</a></li>
-                    <li><a href="#contact">Запись</a></li>
+                    <li><a href="#contact">Контакты</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>Эстетика в каждом движении</h1>
-            <p>Профессиональный маникюр, который подчеркнет твою индивидуальность</p>
-            <a href="https://wa.me/79000000000" class="btn">Записаться через WhatsApp</a>
-        </div>
+        <h1>Эстетика в каждом движении</h1>
+        <p>Профессиональный маникюр, который подчеркнет твою индивидуальность</p>
+        <!-- Ссылка на WhatsApp (замени номер на свой) -->
+        <a href="https://wa.me/79991234567" class="btn">Записаться через WhatsApp</a>
     </section>
 
     <section class="services" id="services">
@@ -36,18 +34,18 @@
             <h2 class="section-title">Мои услуги</h2>
             <div class="service-grid">
                 <div class="service-card">
-                    <h3>Классический маникюр</h3>
-                    <p>Обработка кутикулы и придание формы ногтям</p>
-                    <div class="price">1 200 ₽</div>
+                    <h3>Маникюр</h3>
+                    <p>Классический уход</p>
+                    <div class="price">1200 ₽</div>
                 </div>
                 <div class="service-card">
-                    <h3>Маникюр + Гель-лак</h3>
-                    <p>Стойкое покрытие и идеальный блик</p>
-                    <div class="price">2 000 ₽</div>
+                    <h3>Гель-лак</h3>
+                    <p>Стойкое покрытие</p>
+                    <div class="price">2000 ₽</div>
                 </div>
                 <div class="service-card">
-                    <h3>Дизайн ногтей</h3>
-                    <p>Френч, стемпинг или ручная роспись</p>
+                    <h3>Дизайн</h3>
+                    <p>Любая сложность</p>
                     <div class="price">от 300 ₽</div>
                 </div>
             </div>
@@ -56,14 +54,27 @@
 
     <section class="gallery" id="gallery">
         <div class="container">
-            <h2 class="section-title">Мои работы</h2>
+            <h2 class="section-title">Работы</h2>
             <div class="gallery-grid">
-                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=500&q=60" alt="Работа 1"></div>
-                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=500&q=60" alt="Работа 2"></div>
-                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=500&q=60" alt="Работа 3"></div>
-                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=500&q=60" alt="Работа 4"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=500&q=60"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=500&q=60"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=500&q=60"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=500&q=60"></div>
             </div>
         </div>
     </section>
 
-    <footer id="contact">
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Где мы находимся</h2>
+            <div class="contact-info">
+                <p>📍 ул. Примерная, д. 10, офис 5</p>
+                <p>📞 +7 (999) 123-45-67</p>
+                <p>⏰ Пн-Вс: 10:00 — 21:00</p>
+                <p>📸 Instagram: @nail_studio_beauty</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Nail Studio. Все права защищены. </p>
